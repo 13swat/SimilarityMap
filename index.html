@@ -558,7 +558,7 @@ function quickRead(s) {
 
   // Aggregate fallbacks
   const vals = Object.values(t);
-  const lows = vals.filter(L).length;
+  const lows = vals.filter(isLow).length;
   const highs = vals.filter(isHigh).length;
   if (lows >= 4) return "Easy-going & low-key — light energy across the board, hard to ruffle.";
   if (highs >= 4) return "High-intensity across the board — bold, expressive, plenty going on.";
